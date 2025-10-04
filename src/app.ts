@@ -1,4 +1,3 @@
-import "reflect-metadata";
 import express from "express";
 import { initializeDatabase } from "./config/postgres/postgres.config";
 import errorMiddleware from "./middleware/error.middleware";
