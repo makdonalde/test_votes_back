@@ -1,0 +1,39 @@
+{
+  "name": "test-votes-back",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npx tsc --watch\" \"nodemon dist/main.js\"",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "migration:generate": "typeorm-ts-node-commonjs -d src/config/postgres/postgres.config.ts migration:generate",
+    "migration:create": "typeorm-ts-node-commonjs -d src/config/postgres/postgres.config.ts migration:create",
+    "migration:run": "typeorm-ts-node-commonjs -d src/config/postgres/postgres.config.ts migration:run",
+    "migration:revert": "typeorm-ts-node-commonjs -d src/config/postgres/postgres.config.ts migration:revert",
+    "seed": "ts-node src/database/seed/idea.seed.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.17.1",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "envalid": "^8.1.0",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "pg": "^8.16.3",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^0.3.27"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.6.2",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
