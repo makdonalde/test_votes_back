@@ -12,6 +12,7 @@ class App {
     this.app = express();
 
     this.connectToTheDatabase();
+    this.initializeSecurity();
     this.initializeControllers(controllers);
     this.initializeErrorHandling();
   }
@@ -26,7 +27,7 @@ class App {
     return this.app;
   }
 
-  private initializeSucurity() {
+  private initializeSecurity() {
     this.app.use(
       cors({
         origin: "*",
