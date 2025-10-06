@@ -1,9 +1,10 @@
 import express from "express";
+import cors from "cors";
+import helmet from "helmet";
+
 import { initializeDatabase } from "./config/postgres/postgres.config";
 import errorMiddleware from "./middleware/error.middleware";
 import { Controller } from "./interfaces/controller";
-import cors from "cors";
-import helmet from "helmet";
 
 class App {
   public app: express.Application;

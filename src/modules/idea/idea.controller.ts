@@ -11,12 +11,6 @@ export class IdeaController implements Controller {
   public router = Router();
   constructor() {
     this.initializeRoutes();
-    /*************  ✨ Windsurf Command ⭐  *************/
-    /**
-     * Initializes the routes for the IdeaController.
-     * The route is /idea and it returns all ideas in the database.
-     */
-    /*******  a4be3ad5-a098-44d0-8cf7-bf67f9222150  *******/
   }
 
   private initializeRoutes() {

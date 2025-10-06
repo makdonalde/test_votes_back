@@ -1,6 +1,6 @@
 import { AppDataSource } from "../../config/postgres/postgres.config";
-import { Idea } from "./idea.entity";
 import HttpException from "../../exception/HttpException";
+import { Idea } from "./idea.entity";
 
 export class IdeaService {
   constructor(

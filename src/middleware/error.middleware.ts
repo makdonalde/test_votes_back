@@ -3,9 +3,9 @@ import HttpException from "../exception/HttpException";
 
 function errorMiddleware(
   error: HttpException,
-  request: Request,
+  _request: Request,
   response: Response,
-  next: NextFunction
+  _next: NextFunction
 ) {
   const status = error.status || 500;
   const message = error.message || "Something went wrong";
